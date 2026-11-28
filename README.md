@@ -16,6 +16,12 @@ flowchart LR
     D --> M[Decisiones de<br/>operación y mantención]
 ```
 
+## En movimiento
+
+| Péndulo PID equilibrándose | Simulación 3D en Simio |
+|---|---|
+| <img src="https://raw.githubusercontent.com/railab-usach/pendulo-pid/HEAD/docs/media/pendulo-en-banco.gif" width="380"> | <img src="https://raw.githubusercontent.com/CarryMankeke/simio-bordado-camisas/HEAD/img/vista_3D_maquinas.png" width="380"> |
+
 ## Proyectos
 
 | Proyecto | Qué hace | Herramientas |
