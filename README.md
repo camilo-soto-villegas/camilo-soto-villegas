@@ -30,6 +30,7 @@ flowchart LR
 | [Cabeza InMoov](https://github.com/railab-usach/inmoov-cabeza) | Cabeza robótica que mira, conversa por voz y recuerda | ROS 2, Python, 20 servos |
 | [Robot balancín](https://github.com/railab-usach/RobotBalancinSeguidorDeLinea) | Robot que se equilibra y sigue una línea, paso a paso | Arduino, control |
 | [Inspección de golillas](https://github.com/camilo-soto-villegas/inspeccion-golillas) | Visión artificial que detecta piezas defectuosas | Python, OpenCV, PatchCore |
+| [Bayes en motores turbofán](https://github.com/camilo-soto-villegas/bayes-mh-turbofan) | Inferencia bayesiana con Metropolis-Hastings desde cero sobre datos de NASA | Python, MCMC, multiproceso |
 | [Bordado de camisas](https://github.com/camilo-soto-villegas/simio-bordado-camisas) | Simulación 3D para decidir cuántas máquinas comprar | Simio, Power BI |
 
 ## Herramientas
