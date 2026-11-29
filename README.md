@@ -14,7 +14,7 @@ Busco práctica profesional desde **enero de 2027**.
 
 | Péndulo PID equilibrándose | Simulación 3D en Simio |
 |---|---|
-| <img src="https://raw.githubusercontent.com/railab-usach/pendulo-pid/HEAD/docs/media/pendulo-en-banco.gif" height="300"> | <img src="https://raw.githubusercontent.com/camilo-soto-villegas/simio-bordado-camisas/HEAD/img/vista_3D_maquinas.png" height="300"> |
+| <img src="https://raw.githubusercontent.com/railab-usach/pendulo-pid/HEAD/docs/media/pendulo-en-banco.gif" height="300"> | <img src="https://raw.githubusercontent.com/camilo-soto-villegas/simio-bordado-camisas/HEAD/img/simulacion-3d.gif" height="300"> |
 
 ## Proyectos
 
