@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 230" width="800" height="230" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Qué hago: sensores y cámaras alimentan el control de robots y máquinas, y los datos que guían la operación y la mantención</title>
+  <defs>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+  <g stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#flecha)">
+    <path d="M190,115 C230,115 230,55 268,55"/>
+    <path d="M190,115 C230,115 230,175 268,175"/>
+    <path d="M478,55 L548,55"/>
+    <path d="M478,175 L548,175"/>
+  </g>
+  <g font-size="15" text-anchor="middle">
+    <rect x="10" y="80" width="180" height="70" rx="12" fill="#6e40c9"/>
+    <text x="100" y="111" fill="#ffffff" font-weight="600">Sensores</text>
+    <text x="100" y="131" fill="#ffffff">y cámaras</text>
+
+    <rect x="270" y="20" width="208" height="70" rx="12" fill="#1f6feb"/>
+    <text x="374" y="51" fill="#ffffff" font-weight="600">Control</text>
+    <text x="374" y="71" fill="#ffffff">PID · MPC · PLC</text>
+
+    <rect x="270" y="140" width="208" height="70" rx="12" fill="#1f6feb"/>
+    <text x="374" y="171" fill="#ffffff" font-weight="600">Datos</text>
+    <text x="374" y="191" fill="#ffffff">Python · Power BI · Bayes</text>
+
+    <rect x="550" y="20" width="240" height="70" rx="12" fill="#2da44e"/>
+    <text x="670" y="51" fill="#ffffff" font-weight="600">Robots y máquinas</text>
+    <text x="670" y="71" fill="#ffffff">que se mueven solos</text>
+
+    <rect x="550" y="140" width="240" height="70" rx="12" fill="#2da44e"/>
+    <text x="670" y="171" fill="#ffffff" font-weight="600">Decisiones</text>
+    <text x="670" y="191" fill="#ffffff">de operación y mantención</text>
+  </g>
+</svg>

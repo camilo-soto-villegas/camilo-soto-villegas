@@ -8,19 +8,13 @@ Busco práctica profesional desde **enero de 2027**.
 
 ## Qué hago, en un diagrama
 
-```mermaid
-flowchart LR
-    S[Sensores y cámaras] --> C[Control<br/>PID · MPC · PLC]
-    S --> D[Datos<br/>Python · Power BI]
-    C --> R[Robots y máquinas]
-    D --> M[Decisiones de<br/>operación y mantención]
-```
+<img src="img/que-hago.svg" alt="Sensores y cámaras alimentan el control (PID, MPC, PLC) de robots y máquinas, y los datos (Python, Power BI, Bayes) que guían decisiones de operación y mantención" width="760">
 
 ## En movimiento
 
 | Péndulo PID equilibrándose | Simulación 3D en Simio |
 |---|---|
-| <img src="https://raw.githubusercontent.com/railab-usach/pendulo-pid/HEAD/docs/media/pendulo-en-banco.gif" width="380"> | <img src="https://raw.githubusercontent.com/camilo-soto-villegas/simio-bordado-camisas/HEAD/img/vista_3D_maquinas.png" width="380"> |
+| <img src="https://raw.githubusercontent.com/railab-usach/pendulo-pid/HEAD/docs/media/pendulo-en-banco.gif" height="300"> | <img src="https://raw.githubusercontent.com/camilo-soto-villegas/simio-bordado-camisas/HEAD/img/vista_3D_maquinas.png" height="300"> |
 
 ## Proyectos
 
