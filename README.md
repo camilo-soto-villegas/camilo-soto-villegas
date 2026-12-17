@@ -2,7 +2,7 @@
 
 Estudiante de 5.º año de **Ingeniería Civil en Mecatrónica** en la USACH (Santiago, Chile).
 Me interesa usar **control, automatización y datos** para operar y mantener mejor plantas industriales y mineras.
-Busco práctica profesional desde **enero de 2027**.
+Busco práctica profesional desde **marzo de 2027**.
 
 [LinkedIn](https://www.linkedin.com/in/camilo-soto-villegas/) · [RAI Lab USACH](https://github.com/railab-usach)
 
@@ -15,6 +15,26 @@ Busco práctica profesional desde **enero de 2027**.
 | Péndulo PID equilibrándose | Simulación 3D en Simio |
 |---|---|
 | <img src="https://raw.githubusercontent.com/railab-usach/pendulo-pid/HEAD/docs/media/pendulo-en-banco.gif" height="300"> | <img src="https://raw.githubusercontent.com/camilo-soto-villegas/simio-bordado-camisas/HEAD/img/simulacion-3d.gif" height="300"> |
+
+## Tesis en curso: manipulador móvil
+
+Robot con base omnidireccional y brazo de 6 grados de libertad, para el RAI Lab USACH.
+Primero lo simulo en **ROS 2 y Gazebo**; después se construye. Calibro sus parámetros con **inferencia bayesiana (NUTS)** para que tome objetos con precisión aunque el modelo no sea perfecto.
+
+## Cómo uso la IA (y qué hago yo)
+
+<img src="img/como-trabajo-ia.svg" alt="1. Yo defino el problema, las reglas y la meta. 2. El agente de IA propone y ejecuta. 3. Pruebas automáticas revisan. 4. Yo reviso y decido si se acepta; si no cumple, vuelve a corregirse" width="760">
+
+Uso la IA como un equipo que ejecuta rápido, no como piloto automático.
+
+| Qué uso | Para qué | Ejemplo real |
+|---|---|---|
+| **Claude Code** (agente que programa) | Escribir código, documentación y análisis | Los README de estos repos y los scripts de mis proyectos |
+| **Reglas y pruebas automáticas** | Que el agente no se equivoque en silencio | Un filtro que bloquea claves y datos personales antes de cada commit |
+| **Notas en git** | Que cada decisión quede escrita con fecha | Retomo un proyecto semanas después sin perder el hilo |
+| **Servidor propio** (Linux con GPU) | Correr lo pesado fuera del notebook | Simulaciones de ROS 2, automatizaciones con n8n y un modelo de IA local |
+
+**Lo que no delego:** qué problema resolver, el diseño, revisar cada cambio antes de aceptarlo y comprobar que el resultado tenga sentido físico.
 
 ## Proyectos
 
@@ -29,4 +49,4 @@ Busco práctica profesional desde **enero de 2027**.
 
 ## Herramientas
 
-Python (pandas, SciPy, OpenCV) · Power BI · PLC Delta y SCADA · ROS 2 · Arduino · Simio · MATLAB
+Python (pandas, SciPy, OpenCV) · Power BI · PLC Delta y SCADA · ROS 2 · Arduino · Simio · MATLAB · Git · Claude Code · n8n

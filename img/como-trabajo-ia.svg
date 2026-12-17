@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" width="800" height="180" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Cómo uso la IA: yo defino el problema y las reglas, el agente propone y ejecuta, pruebas automáticas revisan, y yo reviso y decido; si algo falla, vuelve al agente</title>
+  <defs>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+  <g stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#flecha)">
+    <path d="M190,70 L218,70"/>
+    <path d="M390,70 L418,70"/>
+    <path d="M590,70 L618,70"/>
+    <path d="M705,110 L705,160 L305,160 L305,114"/>
+  </g>
+  <text x="505" y="152" font-size="13" fill="#8b949e" text-anchor="middle">si no cumple, vuelve a corregirse</text>
+  <g font-size="15" text-anchor="middle">
+    <rect x="20" y="30" width="170" height="80" rx="12" fill="#6e40c9"/>
+    <text x="105" y="63" fill="#ffffff" font-weight="600">1. Yo defino</text>
+    <text x="105" y="85" fill="#ffffff" font-size="13">problema, reglas y meta</text>
+
+    <rect x="220" y="30" width="170" height="80" rx="12" fill="#1f6feb"/>
+    <text x="305" y="63" fill="#ffffff" font-weight="600">2. El agente</text>
+    <text x="305" y="85" fill="#ffffff" font-size="13">propone y ejecuta</text>
+
+    <rect x="420" y="30" width="170" height="80" rx="12" fill="#1f6feb"/>
+    <text x="505" y="63" fill="#ffffff" font-weight="600">3. Pruebas</text>
+    <text x="505" y="85" fill="#ffffff" font-size="13">automáticas revisan</text>
+
+    <rect x="620" y="30" width="170" height="80" rx="12" fill="#6e40c9"/>
+    <text x="705" y="63" fill="#ffffff" font-weight="600">4. Yo reviso</text>
+    <text x="705" y="85" fill="#ffffff" font-size="13">y decido si se acepta</text>
+  </g>
+</svg>
