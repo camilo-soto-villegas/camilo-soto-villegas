@@ -1,8 +1,9 @@
 # Camilo Soto Villegas
 
 Estudiante de 5.º año de **Ingeniería Civil en Mecatrónica** en la USACH (Santiago, Chile).
-Me interesa usar **control, automatización y datos** para operar y mantener mejor plantas industriales y mineras.
-Busco práctica profesional desde **marzo de 2027**.
+Me interesa la **robótica desde la integración de sistemas**: que la mecánica, la electrónica, el control y el software de un robot funcionen juntos.
+Hago mi práctica en el laboratorio de electrónica de **Maquintel**, con robots de inspección, hasta fines de febrero de 2027.
+Busco práctica profesional desde **marzo de 2027** en robótica, integración de sistemas o automatización.
 
 [LinkedIn](https://www.linkedin.com/in/camilo-soto-villegas/) · [RAI Lab USACH](https://github.com/railab-usach)
 
@@ -49,4 +50,4 @@ Uso la IA como un equipo que ejecuta rápido, no como piloto automático.
 
 ## Herramientas
 
-Python (pandas, SciPy, OpenCV) · Power BI · PLC Delta y SCADA · ROS 2 · Arduino · Simio · MATLAB · Git · Claude Code · n8n
+ROS 2 · Arduino · Python (pandas, SciPy, OpenCV) · PLC Delta y SCADA · MATLAB · Power BI · Simio · Git · Claude Code · n8n
